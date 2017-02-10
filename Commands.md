@@ -28,7 +28,7 @@ Displays usage tips.
 #### Aliases:
 `/perworldresourcepack help`   
 #### Permission:
-`perworldresourcepack.help` (true by default)
+`perworldresourcepack.help` (granted by default)
 
 [Back to Top](#wiki-top)
 
