@@ -42,7 +42,7 @@ Clears resource pack for \<world\> reverting it to default
 #### Aliases:
 `/perworldresourcepack clear`   
 #### Permission:
-`perworldresourcepack.clear` (true by default)
+`perworldresourcepack.clear`
 
 [Back to Top](#wiki-top)
 
