@@ -10,6 +10,6 @@ The big ol' list of everything this plugin can do!
 
 List of all permissions and the defaults.
 
-#### [Known Issues](#Known-Issues)
+#### [Known Issues](https://github.com/SavageCore/PerWorldResourcePack/wiki/Known-Issues)
 
 Common issues and hopefully some tips to fix!
