@@ -9,28 +9,28 @@
 
 ##### Help Permissions
 | Node | Default |
-|---|---|---|
+|---|---|
 | [perworldresourcepack.help](Commands#help-command) | true |
 
 [↑ Back to Top ↑](#wiki-top)
 
 ##### Clear Permissions
 | Node | Default |
-|---|---|---|
+|---|---|
 | [perworldresourcepack.clear](Commands#clear-command) | false |
 
 [↑ Back to Top ↑](#wiki-top)
 
 ##### Debug Permissions
 | Node | Default |
-|---|---|---|
+|---|---|
 | [perworldresourcepack.debug](Commands#debug-command) | false |
 
 [↑ Back to Top ↑](#wiki-top)
 
 ##### Set Permissions
 | Node | Default |
-|---|---|---|
+|---|---|
 | [perworldresourcepack.set.default](Commands#set-command) | false |
 | [perworldresourcepack.set.world._world_name_](Commands#set-command) | false |
 | [perworldresourcepack.set.world.*](Commands#set-command) | false |
@@ -39,7 +39,7 @@
 
 ##### Bypass Permissions
 | Node | Default |
-|---|---|---|
+|---|---|
 | perworldresourcepack.bypass.world._world_name_ | false |
 | perworldresourcepack.bypass.world.* | false |
 
