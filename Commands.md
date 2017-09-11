@@ -74,7 +74,7 @@ Possible values for second line are `ACCEPTED` `DECLINED` and the third line `FA
 ## Set Command
 #### Description:
 The set command is a multi command and it takes two options as the second parameter. They are `default` and `world`.
-You must set the default resource pack before the plugin will function.
+You must set the default resource pack before the plugin will function. Looking for a way to generate the defaults games textures? Try my [program](https://github.com/SavageCore/extract-resource-pack)
 #### Usage:
 `/pwrp set default url`
 
