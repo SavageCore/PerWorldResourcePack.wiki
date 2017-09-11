@@ -1,6 +1,4 @@
-# Known Issues
-
-Here you will find a list of common issues and ways to help you fix them or debug the problem. Failing that feel free to submit an [issue](https://github.com/SavageCore/PerWorldResourcePack/issues) describing the issue.
+Here you will find a list of common issues and ways to help you fix them or debug the problem. Failing that feel free to submit an [issue](https://github.com/SavageCore/PerWorldResourcePack/issues). Logs are helpful!
 
 ## Index
 1. [Stuck at 100%](#stuck-at-100)
