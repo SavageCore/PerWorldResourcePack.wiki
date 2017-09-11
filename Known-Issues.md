@@ -9,9 +9,9 @@ Here you will find a list of common issues and ways to help you fix them or debu
 
 Upon login or world switch users are stuck on a screen saying `Making Request... 100%`
 
-Likely an issue with where you are hosting the texture pack. Firstly, make sure it is a direct download link.
+Likely an issue with where you are hosting the texture pack. Make sure it is a direct download link.
 
-May also be an SSL issue, users will see output similar to this in the games console
+I also came across a SSL issue. Users will see output similar to this in the games console
 
 ```
 [16:20:00] [Downloader 0/INFO]: [STDERR]: javax.net.ssl.SSLHandshakeException: sun.security.validator.ValidatorException: PKIX path building failed: sun.security.provider.certpath.SunCertPathBuilderException: unable to find valid certification path to requested target
@@ -57,6 +57,6 @@ May also be an SSL issue, users will see output similar to this in the games con
 
 In this case the texture pack was being served over SSL and the certificate was from [Let's Encrypt](https://letsencrypt.org/) whose root cert (IdenTrust) was not added to Java until [8u101](https://bugs.openjdk.java.net/browse/JDK-8154757) as of Minecraft 1.11.2 Java ships with 8u25.
 
-Users can press escape to free themselves from the message or to actually fix the issue install Java 8 and point their launcher to the newer `javaw.exe`. But really you should just host your resource packs elsewhere. Perhaps [Minepack](https://minepack.net/)?
+Users can press escape to free themselves from the message or they could install Java 8 and point their launcher to the newer `javaw.exe`. Really you should just host your resource packs elsewhere. Perhaps [Minepack](https://minepack.net/)?
 
 You could also grant people the global [bypass permissions](Permissions#bypass-permissions).
