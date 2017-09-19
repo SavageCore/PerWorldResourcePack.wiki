@@ -94,6 +94,6 @@ You must set the default resource pack before the plugin will function. Looking 
 
 You can either set access to all worlds `perworldresourcepack.set.world.*` or set access on a per world basis `perworldresourcepack.set.world.world_name`. If your permission plugin provides it you can also negate access per world.
 #### Details:
-When setting if the user is in the same world the resource pack will update. Any other users in the affected world(s) need to re-log or switch worlds to update.
+When setting (and if the user is in the same world) the resource pack will update. Any other users in the affected world(s) need to re-log or switch worlds to update.
 
 [Back to Top](#wiki-top)
